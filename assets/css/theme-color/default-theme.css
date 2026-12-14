@@ -1,0 +1,49 @@
+
+/*=======================================
+Template Design By MarkUps	
+Author URI : http://www.markups.io/
+========================================*/
+.mu-copy-right a {
+	color: cadetblue;
+}
+
+.mu-copy-right {
+	color: #ffffff;
+}
+
+.mu-primary-btn:focus,
+.mu-copy-right a:hover,
+.mu-copy-right a:focus {
+	color: #ffffff;
+}
+
+
+
+
+#mu-header.mu-fixed-nav {
+	background-color: #0e295452;
+}
+
+.mu-resume-btn,
+.mu-service-icon-box {
+	border: 2px solid #ffffff;
+	color: #ffffff;
+}
+
+
+.mu-pro-bar .proggress {
+	background-color: #D4AF37 !important;
+}
+
+#mu-featured-slider {
+	background-color: #0E2954;
+}
+
+
+.mu-primary-btn:hover {
+	color: #0E2954;
+}
+
+.mu-header-dot {
+	background-color: #D4AF37;
+}

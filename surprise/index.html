@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <div class="progress"><span id="progressBar"></span></div>
+  <canvas id="confetti"></canvas>
+
+  <!-- 1. COVER -->
+  <section id="cover" class="screen cover">
+    <div class="hearts" id="hearts"></div>
+    <div class="big-number" data-speed="0.1">1</div>
+    <div class="cover-content" data-speed="-0.05">
+      <h1 class="script">Hai Sayaangg</h1>
+      <p class="small-caps">Ada kejutan kecil untukmu</p>
+      <br>
+      <!-- <p class="date">14 Desember</p> -->
+      <button id="openBtn" class="btn">Buka Kejutan 💌</button>
+      <p class="hint">Tekan tombol di atas untuk memulai</p>
+    </div>
+  </section>
+
+  <!-- 2. UCAPAN -->
+  <section id="ucapan" class="screen greeting">
+    <div class="blob b1" data-speed="0.06"></div>
+    <div class="blob b2" data-speed="-0.06"></div>
+    <div class="parallax-text" data-speed="0.1">Anniversary</div>
+    <div class="card reveal">
+      <p class="small-caps">Selamat</p>
+      <h2 class="script big">Anniversary Pertama</h2>
+      <p class="body-text">
+        Genap satu tahun sudah kita jalani bersama.<br>
+        Ada tawa, ada lelah, ada banyak cerita,<br>
+        dan semuanya terasa indah karena kita lewati berdua.
+      </p>
+      <p class="body-text">Terima kasih sudah memilih untuk tetap tinggal.</p>
+    </div>
+    <p class="scroll-hint">Scroll ke bawah ↓</p>
+  </section>
+
+  <!-- 2b. PERJALANAN CINTA -->
+  <section id="perjalanan" class="journey">
+    <h2 class="title reveal">Perjalanan Asmara Kita</h2>
+    <p class="subtitle reveal">Dari pertama kenal sampai hari ini</p>
+
+    <div class="journey-map" id="journeyMap">
+      <svg class="journey-svg" id="journeySvg" aria-hidden="true">
+        <defs>
+          <linearGradient id="jGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#a58fd8"/>
+            <stop offset="100%" stop-color="#7fb2e5"/>
+          </linearGradient>
+        </defs>
+        <path id="journeyBase" fill="none" stroke="rgba(120,105,180,.28)" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+        <path id="journeyProg" fill="none" stroke="url(#jGrad)" stroke-width="5" stroke-linecap="round"/>
+        <circle id="journeyDot" r="9" fill="#fff" stroke="#a58fd8" stroke-width="4"/>
+      </svg>
+
+      <div class="stop left">
+        <div class="marker">🌱</div>
+        <div class="stop-card reveal"><small>Tahap 1</small><h3>Pendekatan</h3><p>Kita mulai saling mengenal. Dari obrolan sederhana, perlahan aku tahu siapa dirimu.</p></div>
+      </div>
+      <div class="parallax-text wish-bg" data-speed="-0.1">Love Story</div>
+      <div class="stop right">
+        <div class="marker">☕</div>
+        <div class="stop-card reveal"><small>Tahap 2</small><h3>Rasa Nyaman</h3><p>Bersamamu, semuanya terasa tenang. Aku bisa jadi diriku sendiri tanpa takut.</p></div>
+      </div>
+      <div class="stop left">
+        <div class="marker">🙍‍♂️</div>
+        <div class="stop-card reveal"><small>Tahap 3</small><h3>Gelisah</h3><p>Saat berjauhan, hatiku terasa gelisah. Di situ aku sadar betapa berartinya kamu.</p></div>
+      </div>
+      <div class="stop right">
+        <div class="marker">💌</div>
+        <div class="stop-card reveal"><small>Tahap 4</small><h3>Keberanian</h3><p>Karena takut kehilangan, aku memberanikan diri untuk menyatakan perasaanku.</p></div>
+      </div>
+      <div class="stop left">
+        <div class="marker">🌸</div>
+        <div class="stop-card reveal"><small>Tahap 5</small><h3>Kepuasan</h3><p>Jawabanmu sesuai dengan harapanku. Hatiku penuh rasa syukur dan bahagia.</p></div>
+      </div>
+      <div class="stop right">
+        <div class="marker">👨🏼‍🤝‍👩🏻</div>
+        <div class="stop-card reveal"><small>Tahap 6</small><h3>Komitmen</h3><p>Kita berjanji untuk saling menjaga dan bersama selamanya.</p></div>
+      </div>
+      <div class="stop left last">
+        <div class="marker">💍</div>
+        <div class="stop-card reveal"><small>Tahap 7</small><h3>Janji Suci</h3><p>Ini bukan akhir kisah cinta kita, tapi awal dari semuanya.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FOTO -->
+  <section id="galeri" class="screen gallery">
+    <h2 class="title reveal">Kenangan Kita</h2>
+    <p class="subtitle reveal">Beberapa potret dari perjalanan kita</p>
+    <div class="photos">
+      <!-- Baris 1: bergerak kanan ke kiri -->
+      <div class="photo-row" data-hspeed="0.08">
+        <figure class="photo"><img src="image/image-8.jpeg" alt="Foto 1" loading="lazy"><figcaption>Keseruan dikala kita bersama</figcaption></figure>
+        <figure class="photo"><img src="image/image-7.jpeg" alt="Foto 2" loading="lazy"><figcaption>Menikmati keidahan alam bersamamu</figcaption></figure>
+        <figure class="photo"><img src="image/image-1.jpeg" alt="Foto 3" loading="lazy"><figcaption>Kita habiskan waktu bersama</figcaption></figure>
+      </div>
+      <!-- Baris 2: bergerak kiri ke kanan -->
+      <div class="photo-row" data-hspeed="-0.08">
+        <figure class="photo"><img src="image/image-6.jpeg" alt="Foto 4" loading="lazy"><figcaption>Berpetualang bersamamu</figcaption></figure>
+        <figure class="photo"><img src="image/image-3.jpeg" alt="Foto 5" loading="lazy"><figcaption>Menikmati indahnya malam dijogja</figcaption></figure>
+        <figure class="photo"><img src="image/image-2.jpeg" alt="Foto 6" loading="lazy"><figcaption>Bahagia selalu ketika bersama</figcaption></figure>
+      </div>
+      <!-- Baris 3: bergerak kanan ke kiri -->
+      <div class="photo-row" data-hspeed="0.08">
+        <figure class="photo"><img src="image/image-5.jpeg" alt="Foto 7" loading="lazy"><figcaption>Momen paling bahagia dalam hidup kita</figcaption></figure>
+        <figure class="photo"><img src="image/image-9.jpeg" alt="Foto 8" loading="lazy"><figcaption>Setelah sekian lama kita menunggu</figcaption></figure>
+        <figure class="photo"><img src="image/image-4.jpeg" alt="Foto 9" loading="lazy"><figcaption>Akhirnya kita bersama</figcaption></figure>
+      </div>
+    </div>
+    <div class="parallax-text side" data-speed="-0.1">Together</div>
+  </section>
+
+  <!-- 4. HARAPAN -->
+  <section id="harapan" class="screen wishes">
+    <div class="blob b3" data-speed="0.06"></div>
+    <div class="blob b4" data-speed="-0.06"></div>
+    <div class="parallax-text wish-bg" data-speed="0.1">Harapan</div>
+    <span class="float-deco d1" data-speed="0.1">✨</span>
+    <span class="float-deco d2" data-speed="-0.08">💜</span>
+    <span class="float-deco d3" data-speed="0.12">🌸</span>
+    <span class="float-deco d4" data-speed="-0.1">🦋</span>
+    <span class="float-deco d5" data-speed="0.08">💙</span>
+    <h2 class="title reveal">Harapan ke Depan</h2>
+    <div class="wish-list">
+      <div class="wish reveal"><span>🌷</span><p>Semoga kita selalu sehat dan bahagia bersama.</p></div>
+      <div class="wish reveal"><span>🏡</span><p>Semoga rumah kita selalu penuh cinta dan ketenangan.</p></div>
+      <div class="wish reveal"><span>🤝</span><p>Semoga kita terus saling mengerti, sabar, dan mendukung.</p></div>
+      <div class="wish reveal"><span>✈️</span><p>Semoga ada lebih banyak perjalanan dan kenangan baru.</p></div>
+      <div class="wish reveal"><span>🤲</span><p>Semoga pernikahan kita Sakina Mawaddah Warohmah</p></div>
+    </div>
+  </section>
+
+  <!-- 5. PENUTUP -->
+  <section id="penutup" class="screen final">
+    <div class="parallax-text" data-speed="0.1">Love</div>
+    <div class="card letter reveal">
+      <h2 class="script big">Untukmu Belahan Jiwaku</h2>
+      <p class="body-text">
+        Terima kasih sudah menjadi rumah untukku.<br>
+        Terima kasih untuk sabarmu, senyummu, dan cintamu setiap hari.
+      </p>
+      <p class="body-text">
+        Aku bersyukur bisa menjalani hidup bersamamu.<br>
+        Semoga kita terus bersama sampai tua nanti.
+      </p>
+      <p class="body-text strong">Aku mencintaimu, hari ini dan selamanya. 💜</p>
+      <p class="script sign">Selamat Anniversary, 14 Desember</p>
+      <button id="againBtn" class="btn small">Hujan confetti lagi 🎉</button>
+    </div>
+  </section>
+
+  <!-- Musik latar: taruh file musik.mp3 di folder yang sama -->
+  <audio id="bgm" src="sound/backsound.mp3" loop preload="auto"></audio>
+  <button id="musicBtn" class="music-btn hidden" aria-label="Jeda atau putar musik" title="Jeda / putar musik">🎵</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
